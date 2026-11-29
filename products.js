@@ -1,11 +1,11 @@
+
 /*
   CHUUERALE – QUẢN LÝ SẢN PHẨM TẠI ĐÂY
   Thêm/sửa sản phẩm ngay trong mảng PRODUCTS.
   sourceType:
     "new"     = Hàng mới
     "curated" = Hàng tuyển chọn
-  Đặt ảnh thật trong assets/products/ và cập nhật trường image.
-  Giá hiện tại là dữ liệu demo, cần thay trước khi nhận đơn.
+  Mỗi sản phẩm dùng images để chứa nhiều ảnh.
 */
 
 const PRODUCTS = [
@@ -14,13 +14,11 @@ const PRODUCTS = [
     name: "Era Alice",
     category: "Dresses",
     sourceType: "new",
-
     images: [
       "assets/products/CHR001.jpg",
       "assets/products/CHR001-2.jpg",
       "assets/products/CHR001-3.jpg"
     ],
-
     rentalPrice: 199000,
     rentalUnit: "ngày",
     salePrice: 995000,
@@ -30,8 +28,7 @@ const PRODUCTS = [
     description: "Thiết kế tweed mới với phom dáng nữ tính, phù hợp cho những buổi hẹn và dịp đặc biệt.",
     canRent: true,
     canBuy: true
-  }
-];
+  },
   {
     code: "CHR002",
     name: "Black Evening Dress",
@@ -82,8 +79,8 @@ const PRODUCTS = [
   }
 ];
 
-// Thay bằng link đặt hàng chính thức (Instagram/Zalo) trước khi xuất bản.
 const CONTACT_URL = "https://www.instagram.com/chuu_era.le/";
+
 const SOCIAL_LINKS = {
   instagram: "https://www.instagram.com/chuu_era.le/",
   threads: "https://www.threads.net/@chuu_era.le",
