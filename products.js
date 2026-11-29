@@ -15,9 +15,9 @@ const PRODUCTS = [
     category: "Dresses",
     sourceType: "new",
     images: [
-      "assets/products/CHR001.jpg",
-      "assets/products/CHR001-2.jpg",
-      "assets/products/CHR001-3.jpg"
+      "assets/products/CHR001.JPG",
+      "assets/products/CHR001-2.JPG",
+      "assets/products/CHR001-3.JPG"
     ],
     rentalPrice: 199000,
     rentalUnit: "ngày",
@@ -31,17 +31,21 @@ const PRODUCTS = [
   },
   {
     code: "CHR002",
-    name: "Black Evening Dress",
+    name: "Era Sò Vintage Acelia",
     category: "Dresses",
     sourceType: "curated",
-    image: "assets/products/CHR002.jpg",
-    rentalPrice: 180000,
+    images: [
+      "assets/products/CHR002.JPG",
+      "assets/products/CHR002-2.JPG",
+      "assets/products/CHR002-3.JPG"
+    ],
+    rentalPrice: 270000,
     rentalUnit: "ngày",
-    salePrice: 1090000,
-    sizes: ["S", "M"],
-    colors: ["Black"],
+    salePrice: 1320000,
+    sizes: ["S","M", "L"],
+    colors: ["Xanh", "Be"],
     status: "Còn hàng",
-    description: "Một thiết kế đầm đen được Chuuerale tuyển chọn kỹ lưỡng, thanh lịch cho những buổi tiệc tối.",
+    description: "Một chiếc váy nhẹ nhàng custom 99% giống Sò Vintage với giá ưu đãi.",
     canRent: true,
     canBuy: true
   },
