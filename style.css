@@ -177,3 +177,13 @@ body.modal-open{overflow:hidden}
     overflow: visible;
   }
 }
+
+/* Đồng bộ màu nền khung ảnh với phần thông tin */
+.modal-photo {
+  background: var(--white) !important;
+}
+
+.gallery-image {
+  background: var(--white);
+  object-fit: contain;
+}
