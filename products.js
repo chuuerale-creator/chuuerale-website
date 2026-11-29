@@ -7,14 +7,20 @@
   Đặt ảnh thật trong assets/products/ và cập nhật trường image.
   Giá hiện tại là dữ liệu demo, cần thay trước khi nhận đơn.
 */
+
 const PRODUCTS = [
   {
     code: "CHR001",
     name: "Era Alice",
     category: "Dresses",
     sourceType: "new",
-    image: "assets/products/CHR001.jpg","assets/products/CHR001-2.jpg",
-  "assets/products/CHR001-3.jpg",
+
+    images: [
+      "assets/products/CHR001.jpg",
+      "assets/products/CHR001-2.jpg",
+      "assets/products/CHR001-3.jpg"
+    ],
+
     rentalPrice: 199000,
     rentalUnit: "ngày",
     salePrice: 995000,
@@ -24,7 +30,8 @@ const PRODUCTS = [
     description: "Thiết kế tweed mới với phom dáng nữ tính, phù hợp cho những buổi hẹn và dịp đặc biệt.",
     canRent: true,
     canBuy: true
-  },
+  }
+];
   {
     code: "CHR002",
     name: "Black Evening Dress",
