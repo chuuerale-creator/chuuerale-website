@@ -10,13 +10,14 @@
 const PRODUCTS = [
   {
     code: "CHR001",
-    name: "Tweed Mini Dress",
+    name: "Era Alice",
     category: "Dresses",
     sourceType: "new",
-    image: "assets/products/CHR001.jpg",
-    rentalPrice: 150000,
+    image: "assets/products/CHR001.jpg","assets/products/CHR001-2.jpg",
+  "assets/products/CHR001-3.jpg",
+    rentalPrice: 199000,
     rentalUnit: "ngày",
-    salePrice: 890000,
+    salePrice: 995000,
     sizes: ["S", "M"],
     colors: ["Cream"],
     status: "Còn hàng",
